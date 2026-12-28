@@ -5307,5 +5307,176 @@ namespace Resources {
                 return ResourceManager.GetString("WondrousTailsProbabilities_ShuffleAverageLabel", resourceCulture);
             }
         }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Classic marker.
+        /// </summary>
+        internal static string CastBarAdjustments_ClassicMode {
+            get {
+                return ResourceManager.GetString("CastBarAdjustments_ClassicMode", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Countdown (when “Casting” is hidden).
+        /// </summary>
+        internal static string CastBarAdjustments_Countdown {
+            get {
+                return ResourceManager.GetString("CastBarAdjustments_Countdown", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Classic extra height.
+        /// </summary>
+        internal static string CastBarAdjustments_ExtraHeight {
+            get {
+                return ResourceManager.GetString("CastBarAdjustments_ExtraHeight", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Hide “Casting” text.
+        /// </summary>
+        internal static string CastBarAdjustments_HideCasting {
+            get {
+                return ResourceManager.GetString("CastBarAdjustments_HideCasting", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Hide countdown text.
+        /// </summary>
+        internal static string CastBarAdjustments_HideCountdown {
+            get {
+                return ResourceManager.GetString("CastBarAdjustments_HideCountdown", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Hide icon.
+        /// </summary>
+        internal static string CastBarAdjustments_HideIcon {
+            get {
+                return ResourceManager.GetString("CastBarAdjustments_HideIcon", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Hide “Interrupted” text.
+        /// </summary>
+        internal static string CastBarAdjustments_HideInterrupted {
+            get {
+                return ResourceManager.GetString("CastBarAdjustments_HideInterrupted", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Hide ability name.
+        /// </summary>
+        internal static string CastBarAdjustments_HideName {
+            get {
+                return ResourceManager.GetString("CastBarAdjustments_HideName", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Marker color.
+        /// </summary>
+        internal static string CastBarAdjustments_MarkerColor {
+            get {
+                return ResourceManager.GetString("CastBarAdjustments_MarkerColor", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Ability name.
+        /// </summary>
+        internal static string CastBarAdjustments_Name {
+            get {
+                return ResourceManager.GetString("CastBarAdjustments_Name", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to SlideCast window (ms).
+        /// </summary>
+        internal static string CastBarAdjustments_OffsetMilliseconds {
+            get {
+                return ResourceManager.GetString("CastBarAdjustments_OffsetMilliseconds", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Ready color.
+        /// </summary>
+        internal static string CastBarAdjustments_ReadyColor {
+            get {
+                return ResourceManager.GetString("CastBarAdjustments_ReadyColor", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Automatic Window.
+        /// </summary>
+        internal static string CastBarAdjustments_AutomaticWindow {
+            get {
+                return ResourceManager.GetString("CastBarAdjustments_AutomaticWindow", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Show SlideCast Marker.
+        /// </summary>
+        internal static string CastBarAdjustments_ShowSlideCast {
+            get {
+                return ResourceManager.GetString("CastBarAdjustments_ShowSlideCast", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Classic marker width.
+        /// </summary>
+        internal static string CastBarAdjustments_Width {
+            get {
+                return ResourceManager.GetString("CastBarAdjustments_Width", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Horizontal offset.
+        /// </summary>
+        internal static string CastBarAdjustments_X {
+            get {
+                return ResourceManager.GetString("CastBarAdjustments_X", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Vertical offset.
+        /// </summary>
+        internal static string CastBarAdjustments_Y {
+            get {
+                return ResourceManager.GetString("CastBarAdjustments_Y", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Customize your cast bar and show a Slide Cast marker..
+        /// </summary>
+        internal static string ModificationDescription_CastBarAdjustments {
+            get {
+                return ResourceManager.GetString("ModificationDescription_CastBarAdjustments", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Cast Bar Adjustments.
+        /// </summary>
+        internal static string ModificationDisplay_CastBarAdjustments {
+            get {
+                return ResourceManager.GetString("ModificationDisplay_CastBarAdjustments", resourceCulture);
+            }
+        }
     }
 }

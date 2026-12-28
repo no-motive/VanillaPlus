@@ -1892,4 +1892,61 @@ Must hold shift while right clicking to nav up.</value>
   <data name="AethernetTeleport_ChatTeleportingTo" xml:space="preserve">
     <value>Teleporting to </value>
   </data>
+  <data name="CastBarAdjustments_ClassicMode" xml:space="preserve">
+    <value>Classic marker</value>
+  </data>
+  <data name="CastBarAdjustments_Countdown" xml:space="preserve">
+    <value>Countdown (when “Casting” is hidden)</value>
+  </data>
+  <data name="CastBarAdjustments_ExtraHeight" xml:space="preserve">
+    <value>Classic extra height</value>
+  </data>
+  <data name="CastBarAdjustments_HideCasting" xml:space="preserve">
+    <value>Hide “Casting” text</value>
+  </data>
+  <data name="CastBarAdjustments_HideCountdown" xml:space="preserve">
+    <value>Hide countdown text</value>
+  </data>
+  <data name="CastBarAdjustments_HideIcon" xml:space="preserve">
+    <value>Hide icon</value>
+  </data>
+  <data name="CastBarAdjustments_HideInterrupted" xml:space="preserve">
+    <value>Hide “Interrupted” text</value>
+  </data>
+  <data name="CastBarAdjustments_HideName" xml:space="preserve">
+    <value>Hide ability name</value>
+  </data>
+  <data name="CastBarAdjustments_MarkerColor" xml:space="preserve">
+    <value>Marker color</value>
+  </data>
+  <data name="CastBarAdjustments_Name" xml:space="preserve">
+    <value>Ability name</value>
+  </data>
+  <data name="CastBarAdjustments_OffsetMilliseconds" xml:space="preserve">
+    <value>SlideCast window (ms)</value>
+  </data>
+  <data name="CastBarAdjustments_ReadyColor" xml:space="preserve">
+    <value>Ready color</value>
+  </data>
+  <data name="CastBarAdjustments_AutomaticWindow" xml:space="preserve">
+    <value>Automatic Window</value>
+  </data>
+  <data name="CastBarAdjustments_ShowSlideCast" xml:space="preserve">
+    <value>Show SlideCast Marker</value>
+  </data>
+  <data name="CastBarAdjustments_Width" xml:space="preserve">
+    <value>Classic marker width</value>
+  </data>
+  <data name="CastBarAdjustments_X" xml:space="preserve">
+    <value>Horizontal offset</value>
+  </data>
+  <data name="CastBarAdjustments_Y" xml:space="preserve">
+    <value>Vertical offset</value>
+  </data>
+  <data name="ModificationDescription_CastBarAdjustments" xml:space="preserve">
+    <value>Customize your cast bar and show a Slide Cast marker.</value>
+  </data>
+  <data name="ModificationDisplay_CastBarAdjustments" xml:space="preserve">
+    <value>Cast Bar Adjustments</value>
+  </data>
 </root>

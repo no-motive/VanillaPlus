@@ -1,3 +1,5 @@
+https://raw.githubusercontent.com/no-motive/VanillaPlus/MyVanillaPlusFeatures/pluginmaster.json
+
 # Vanilla Plus
 [![Download count](https://img.shields.io/endpoint?url=https://qzysathwfhebdai6xgauhz4q7m0mzmrf.lambda-url.us-east-1.on.aws/VanillaPlus)](https://github.com/MidoriKami/VanillaPlus)
 

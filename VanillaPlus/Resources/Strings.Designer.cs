@@ -4512,7 +4512,16 @@ namespace Resources {
                 return ResourceManager.GetString("PositionalHelper_CombatHitRatioMessage", resourceCulture);
             }
         }
-        
+
+        /// <summary>
+        ///     Looks up a localized string similar to Visual Style.
+        /// </summary>
+        internal static string PositionalHelper_CategoryVisualStyle {
+            get {
+                return ResourceManager.GetString("PositionalHelper_CategoryVisualStyle", resourceCulture);
+            }
+        }
+
         /// <summary>
         ///     Looks up a localized string similar to Enable Moving.
         /// </summary>
@@ -4521,22 +4530,94 @@ namespace Resources {
                 return ResourceManager.GetString("PositionalHelper_EnableMoving", resourceCulture);
             }
         }
-        
+
         /// <summary>
-        ///     Looks up a localized string similar to Learned comboed positional: {0}.
+        ///     Looks up a localized string similar to Enable Preview.
         /// </summary>
-        internal static string PositionalHelper_LearnedComboedCue {
+        internal static string PositionalHelper_EnablePreview {
             get {
-                return ResourceManager.GetString("PositionalHelper_LearnedComboedCue", resourceCulture);
+                return ResourceManager.GetString("PositionalHelper_EnablePreview", resourceCulture);
             }
         }
-        
+
         /// <summary>
-        ///     Looks up a localized string similar to Learned uncomboed positional: {0}.
+        ///     Looks up a localized string similar to Text Edge.
         /// </summary>
-        internal static string PositionalHelper_LearnedUncomboedCue {
+        internal static string PositionalHelper_TextEdge {
             get {
-                return ResourceManager.GetString("PositionalHelper_LearnedUncomboedCue", resourceCulture);
+                return ResourceManager.GetString("PositionalHelper_TextEdge", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Text Glare.
+        /// </summary>
+        internal static string PositionalHelper_TextGlare {
+            get {
+                return ResourceManager.GetString("PositionalHelper_TextGlare", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Text Glow.
+        /// </summary>
+        internal static string PositionalHelper_TextGlow {
+            get {
+                return ResourceManager.GetString("PositionalHelper_TextGlow", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Hit Text Color.
+        /// </summary>
+        internal static string PositionalHelper_HitColor {
+            get {
+                return ResourceManager.GetString("PositionalHelper_HitColor", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Font.
+        /// </summary>
+        internal static string PositionalHelper_LabelFont {
+            get {
+                return ResourceManager.GetString("PositionalHelper_LabelFont", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Font Size.
+        /// </summary>
+        internal static string PositionalHelper_LabelFontSize {
+            get {
+                return ResourceManager.GetString("PositionalHelper_LabelFontSize", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Scale.
+        /// </summary>
+        internal static string PositionalHelper_LabelScale {
+            get {
+                return ResourceManager.GetString("PositionalHelper_LabelScale", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Text Outline.
+        /// </summary>
+        internal static string PositionalHelper_LabelTextOutline {
+            get {
+                return ResourceManager.GetString("PositionalHelper_LabelTextOutline", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///     Looks up a localized string similar to Miss Text Color.
+        /// </summary>
+        internal static string PositionalHelper_MissColor {
+            get {
+                return ResourceManager.GetString("PositionalHelper_MissColor", resourceCulture);
             }
         }
         
@@ -4557,15 +4638,6 @@ namespace Resources {
                 return ResourceManager.GetString("PositionalHelper_MovePlaceholder", resourceCulture);
             }
         }
-        
-        /// <summary>
-        ///     Looks up a localized string similar to Show Hits.
-        /// </summary>
-        internal static string PositionalHelper_ShowHits {
-            get {
-                return ResourceManager.GetString("PositionalHelper_ShowHits", resourceCulture);
-            }
-        }
 
         /// <summary>
         ///     Looks up a localized string similar to Show Combat Hit Rate in Chat.
@@ -4577,11 +4649,11 @@ namespace Resources {
         }
         
         /// <summary>
-        ///     Looks up a localized string similar to Show Learned.
+        ///     Looks up a localized string similar to Show Hits.
         /// </summary>
-        internal static string PositionalHelper_ShowLearned {
+        internal static string PositionalHelper_ShowHits {
             get {
-                return ResourceManager.GetString("PositionalHelper_ShowLearned", resourceCulture);
+                return ResourceManager.GetString("PositionalHelper_ShowHits", resourceCulture);
             }
         }
         

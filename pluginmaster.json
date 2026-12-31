@@ -1,7 +1,7 @@
 [
   {
     "Description": "Disable other versions of VanillaPlus before enabling this fork. Open /plus and search for Cast Bar Adjustments.",
-    "AssemblyVersion": "1.4.8.3",
+    "AssemblyVersion": "1.4.8.5",
     "RepoUrl": "https://github.com/no-motive/VanillaPlus/tree/MyVanillaPlusFeatures",
     "Author": "MidoriKami (upstream), no-motive (fork)",
     "ApplicableVersion": "any",
@@ -10,13 +10,13 @@
     "InternalName": "MyVanillaPlusFeatures",
     "Punchline": "VanillaPlus with Cast Bar Adjustments",
     "AcceptsFeedback": false,
-    "LastUpdate": 1798612482,
+    "LastUpdate": 1798720399,
     "Tags": [
       "ui",
       "castbar"
     ],
-    "DownloadLinkInstall": "https://github.com/no-motive/VanillaPlus/releases/download/v1.4.8.3/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/no-motive/VanillaPlus/releases/download/v1.4.8.3/latest.zip",
-    "DownloadLinkTesting": "https://github.com/no-motive/VanillaPlus/releases/download/v1.4.8.3/latest.zip"
+    "DownloadLinkInstall": "https://github.com/no-motive/VanillaPlus/releases/download/v1.4.8.5/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/no-motive/VanillaPlus/releases/download/v1.4.8.5/latest.zip",
+    "DownloadLinkTesting": "https://github.com/no-motive/VanillaPlus/releases/download/v1.4.8.5/latest.zip"
   }
 ]
